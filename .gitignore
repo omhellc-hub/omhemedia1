@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# production
+.next/
+
+# misc
+.DS_Store
+.env.local
+node_modules/
+node_modules/
+node_modules/
+node_modules/
