@@ -1,16 +1,17 @@
+// tailwind.config.js
 module.exports = {
   content: [
     "./pages/**/*.{js,ts,jsx,tsx}",
-    "./components/**/*.{js,ts,jsx,tsx}"
+    "./components/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
     extend: {
       colors: {
-        spotifyGreen: "#1DB954",
         spotifyBlack: "#191414",
-        spotifyWhite: "#FFFFFF"
-      }
-    }
+        spotifyGreen: "#1DB954",
+        spotifyWhite: "#FFFFFF",
+      },
+    },
   },
-  plugins: []
-}
+  plugins: [],
+};

@@ -2,6 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  font-family: Arial, sans-serif;
+/* Ekstra gradient background */
+.bg-gradient-spotify {
+  background: linear-gradient(90deg, #1DB954 0%, #191414 100%);
 }
